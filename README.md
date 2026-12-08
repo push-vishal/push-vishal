@@ -9,11 +9,7 @@
 
 ## 🚀 About Me
 
-- 🎓 Second-year Computer Science & Artificial Intelligence student
-- 💡 Interested in AI and Web Development
-- 🛠 Currently building **Investizen-Unified Porfolio Manager**
-- 🌱 Currently learning **Python** and **JavaScript**
-- 🏆 Hackathon Participant
+I am a second-year Computer Science and Artificial Intelligence student passionate about building impactful solutions through AI and software development. I enjoy exploring new technologies, developing real-world projects, and continuously improving my technical skills.
 
 ---
 
